@@ -17,7 +17,7 @@
     <p>Log Out ends the local session. Hook spots, hang events, reservations, photos, and Peg balance remain on the device. Delete Account removes the local session together with spots, frozen snapshots, profile fields, media files saved by Hookit, Peg balance, and purchase ledger markers on this install.</p>
 
     <h2>Data on this device</h2>
-    <p>Hook spot labels, rooms, position notes, occupancy, hang events, reservation plans, retirement notes, reference photos you attach, profile display name and household label, Peg balance, and related preferences are stored in the app sandbox on this device. Sample photos shipped with the app are illustrations only and are not uploaded.</p>
+    <p>Hook spot labels, rooms, position notes, occupancy, hang events, reservation plans, retirement notes, reference photos you attach, profile display name and household label, Peg balance, and related preferences are stored in the app sandbox on this device. Photos you attach are stored locally and are not uploaded by Hookit.</p>
     <p>Settings includes an optional preference labeled iCloud Private Backup. Hookit does not run its own cloud sync service. If you enable Apple’s device-level iCloud Backup in iOS Settings, Apple may include app sandbox data in that backup according to Apple’s rules.</p>
     <p>You may export a local archive (JSON or CSV) from Settings. Export is initiated by you and shared through the system share sheet you choose. Uninstalling Hookit deletes local records that were not exported or otherwise backed up by iOS.</p>
 
@@ -25,7 +25,10 @@
     <p>Camera access is requested only after you tap Take Photo on a spot detail screen. Photos you accept are copied into the app sandbox and attached to that spot. Hookit does not scan the camera in the background. If you deny camera access, you can still keep text records and use Choose Photos.</p>
 
     <h2>Photo library</h2>
-    <p>Photo library access is used only after you tap Choose Photos (or Browse Device Photos) so you can attach an existing image to a hook spot. Hookit copies the items you select into the app sandbox and does not modify your library. Hookit does not request add-only photo library write permission.</p>
+    <p>Photo library access is requested only after you tap Choose Photos so you can attach an existing image to a hook spot. Hookit copies the items you select into the app sandbox and does not modify your library. Hookit does not request add-only photo library write permission.</p>
+
+    <h2>Microphone and speech</h2>
+    <p>Microphone and speech recognition are requested only after you tap Speak Note while editing a hang-item name or position note. Recognized words fill that text field on this device. You can always type instead. Hookit does not record voice notes in the background.</p>
 
     <h2>Purchases</h2>
     <p>Peg packs are consumable in-app purchases processed by Apple. Product identifiers use the form com.hookit.peg1 through com.hookit.peg8. Hookit keeps the resulting Peg balance on this device. The balance is not restored after you delete the app, erase its data, or delete the local account. Apple handles payment and refund requests.</p>
@@ -34,13 +37,16 @@
     <p>After you sign in and reach the main tabs, Hookit may show the system notification prompt. If you allow notifications, the device token is stored locally on this device so Hookit can register for remote notifications. Hookit does not upload your hook records to a Hookit server as part of that registration.</p>
 
     <h2>Permissions Hookit does not request</h2>
-    <p>Hookit does not request App Tracking Transparency, microphone access, or speech recognition. Hookit does not read the advertising identifier and does not include advertising SDKs that sell your photos.</p>
+    <p>Hookit does not request App Tracking Transparency. Hookit does not read the advertising identifier and does not include advertising SDKs that sell your photos.</p>
+
+    <h2>Legal pages in the app</h2>
+    <p>Privacy Policy and User Agreement open in the system browser (Safari) from login and Account. Hookit does not display those pages inside an in-app web view.</p>
 
     <h2>What we do not collect</h2>
-    <p>There is no Hookit analytics server receiving your hook records. Demo sample home content is local illustration data, not a networked social feed.</p>
+    <p>There is no Hookit analytics server receiving your hook records. Hook records stay on this device and are not a networked social feed.</p>
 
     <h2>Contact</h2>
-    <p>Use Support inside Hookit Settings, or email 910818179@qq.com.</p>
+    <p>Use Support inside Hookit Settings (Account → About &amp; Policies → Support). Support opens the public Hookit legal site in the system browser.</p>
     <p><a href="user-agreement.html">User Agreement</a></p>
   </main>
 </body>
